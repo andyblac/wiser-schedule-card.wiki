@@ -55,7 +55,9 @@ The editor uses the same timeline and period controls whether it is opened from 
 
 - Assigned rooms/devices remain visible but dimmed while a schedule is being edited.
 - A room or device schedule chooser remains visible but disabled while editing.
+- The Selected period panel remains visible but dimmed until a period is selected.
 - The toolbar and timeline keep their positions when edit mode starts.
+- Navigation keeps the card visible and preserves its height, preventing the dashboard from jumping when opening or closing a schedule.
 - The schedule name remains editable in the header.
 
 Use **Save** to apply the draft or **Cancel** (including toolbar Back) to discard it.
